@@ -1,0 +1,149 @@
+/* Définition des couleurs de base */
+:root {
+    --jaune-or: #FFD700;
+    --rouge: #D32F2F;
+    --noir: #212121;
+    --gris: #B0BEC5;
+    --gris-fonce: #607D8B;
+}
+
+/* Mise en page générale */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4; /* Fond clair */
+    color: var(--noir); /* Texte noir pour le contraste */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style pour les titres dans des cadres */
+h1, h2 {
+    background-color: var(--jaune-or); /* Fond jaune or */
+    color: var(--noir); /* Texte noir */
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+    border: 2px solid var(--gris);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Formulaires */
+form {
+    background-color: #fff; /* Fond blanc */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    box-sizing: border-box;
+    border: 2px solid var(--gris);
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+/* Champs de formulaire */
+input[type="text"], input[type="number"], select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid var(--gris);
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+input[type="submit"] {
+    background-color: var(--rouge);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    background-color: var(--jaune-or); /* Changer la couleur du bouton au survol */
+}
+
+select {
+    background-color: #fff;
+    border: 2px solid var(--gris);
+    color: var(--noir);
+    font-size: 1em;
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* Messages de confirmation */
+p {
+    text-align: center;
+    font-size: 1.2em;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 4px;
+    background-color: #e8f5e9;
+    color: #388e3c; /* Message de succès en vert */
+}
+
+p.error {
+    background-color: #ffebee;
+    color: #d32f2f; /* Message d'erreur en rouge */
+}
+
+/* Bordures et espacements */
+input[type="submit"], select, input[type="text"], input[type="number"] {
+    margin-top: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: var(--gris-fonce);
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+/* Sélection des éléments de la liste déroulante */
+select option {
+    background-color: #f0f0f0;
+}
+
+/* Style pour les boutons au survol */
+input[type="submit"]:hover {
+    background-color: var(--jaune-or);
+    color: var(--noir);
+}
+
+/* Mise en page mobile-friendly */
+@media (max-width: 768px) {
+    body {
+        padding: 20px;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    input[type="submit"] {
+        width: 100%;
+    }
+}
+
+/* Cadre pour les titres dans les sections de formulaire */
+h3 {
+    background-color: var(--rouge);
+    color: white;
+    padding: 10px;
+    margin: 20px 0 10px 0;
+    text-align: center;
+    border-radius: 5px;
+    border: 2px solid var(--gris);
+}

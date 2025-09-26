@@ -1,0 +1,136 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid red;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    height: 80px; /* Ajuste la taille du logo */
+}
+
+.navigation {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    background-color: gold;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid red;
+    border-radius: 5px;
+    font-size: 18px;
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.btn:hover {
+    background-color: orange;
+}
+
+/* Titres */
+h2 {
+    text-align: left;
+    color: black;
+    margin-left: 5%;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Tableau */
+table {
+    width: 90%;
+    margin: 10px auto;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+th {
+    background-color: gold;
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    text-transform: capitalize;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Liens Supprimer */
+a[href*="supprimer"] {
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+a[href*="supprimer"]:hover {
+    text-decoration: underline;
+    color: darkred;
+}
+
+/* Bouton pour vider le tableau de bord */
+h3 {
+    font-size: 20px;
+    text-align: center;
+    color: black;
+    margin-top: 30px;
+}
+
+/* a[href*="vider_dashboard"] {
+    display: block;
+    text-align: center;
+    color: red;
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 20px auto;
+} */
+
+ a[href*="vider_dashboard"]:hover {
+    text-decoration: underline;
+    color: darkred;
+} 
+
+a[href*="supprimer"] {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+ 
+a[href*="supprimer"]:hover {
+       text-align: center;
+} 
+ button{
+    background-color: #ddd;
+ }

@@ -1,0 +1,79 @@
+/* Réinitialisation des styles */
+body, h1, h2, h3, table {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+body {
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+/* Style de l'en-tête */
+header {
+    background-color: #222;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.logo-container .logo {
+    width: 100px;
+    height: auto;
+}
+
+/* Style des boutons */
+.btn {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    display: inline-block;
+    margin: 10px;
+}
+
+/* Boutons spécifiques */
+.btn[href*="dashboard"] { background-color: #808080; color: white; }  /* Gris */
+.btn[href*="ajouter_mouvement"] { background-color: #FFD700; color: black; } /* Jaune or */
+.btn[href*="index.php"] { background-color: #DC3545; color: white; } /* Rouge */
+.btn[href*="vider_dashboard"] { background-color: #B22222; color: white; } /* Rouge foncé */
+
+.btn:hover {
+    opacity: 0.8;
+}
+
+/* Style des tableaux */
+table {
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+/* En-tête du tableau */
+th {
+    background-color: #808080; /* Gris */
+    color: white;
+}
+
+/* Lignes du tableau */
+tr:nth-child(even) { background-color: #f2f2f2; } /* Gris clair */
+tr:nth-child(odd) { background-color: #ffffff; } /* Blanc */
+
+/* Liens de suppression */
+a[href*="supprimer"] {
+    color: red;
+    font-weight: bold;
+}
+
+a[href*="supprimer"]:hover {
+    text-decoration: underline;
+}
